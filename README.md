@@ -66,7 +66,7 @@ Learn more: [au2mator Privileged Identity Management](https://au2mator.com/privi
 3. Download this PowerShell script and save it to your au2mator PowerShell script path.
 4. Read the [article for this service](https://au2mator.com/add-user-to-group-active-directory-self-service-with-au2mator/?utm_source=github&utm_medium=social&utm_campaign=AD_AddUserToGroup&utm_content=Readme) for the details.
 
-The au2mator Self-Service Portal starts processes in your Microsoft automation engines: [System Center Orchestrator](https://au2mator.com/scorch-automation/?utm_source=github&utm_medium=social&utm_campaign=AD_AddUserToGroup&utm_content=Readme), [Azure Automation](https://au2mator.com/azure-automation-self-service/?utm_source=github&utm_medium=social&utm_campaign=AD_AddUserToGroup&utm_content=Readme), [PowerShell](https://au2mator.com/powershell-automation-self-service/?utm_source=github&utm_medium=social&utm_campaign=AD_AddUserToGroup&utm_content=Readme), and System Center SMA.
+The au2mator Self-Service Portal starts processes in your Microsoft automation engines: [System Center Orchestrator](https://au2mator.com/scorch-automation/?utm_source=github&utm_medium=social&utm_campaign=AD_AddUserToGroup&utm_content=Readme), [Azure Automation](https://au2mator.com/azure-automation-self-service/?utm_source=github&utm_medium=social&utm_campaign=AD_AddUserToGroup&utm_content=Readme) and [PowerShell](https://au2mator.com/powershell-automation-self-service/?utm_source=github&utm_medium=social&utm_campaign=AD_AddUserToGroup&utm_content=Readme).
 
 ## Premier Services
 
